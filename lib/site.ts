@@ -8,6 +8,8 @@
  */
 export const site = {
   name: "AI Society Vienna",
+  /** Canonical origin, used for metadata, sitemap, robots and structured data. */
+  url: "https://www.aisocietyvienna.tech",
   mission:
     "We make artificial intelligence tangible for every student at WU - through hands-on workshops, world-class speakers and a community that builds.",
   foundedYear: 2026,

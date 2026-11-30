@@ -6,6 +6,7 @@ import { Backdrop } from "@/components/Backdrop";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
 
 const title = "Vienna, meet Philadelphia - AI Society Vienna partners with AI@Penn";
 const description =
@@ -31,6 +32,28 @@ function Fact({ label, children }: { label: string; children: ReactNode }) {
 export default function AiPennPartnershipPost() {
   return (
     <main className="relative min-h-screen overflow-hidden">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "NewsArticle",
+          headline: "Vienna, meet Philadelphia: AI Society Vienna partners with AI@Penn",
+          description,
+          datePublished: "2026-11-30",
+          image: [`${site.url}${image}`],
+          url: `${site.url}/news/ai-penn-partnership`,
+          author: { "@type": "Organization", name: site.name, url: site.url },
+          publisher: { "@id": `${site.url}/#organization`, "@type": "Organization", name: site.name },
+          about: [
+            { "@type": "Organization", name: site.name, url: site.url },
+            { "@type": "Organization", name: "AI@Penn", parentOrganization: { "@type": "CollegeOrUniversity", name: "University of Pennsylvania" } },
+          ],
+          mentions: [
+            { "@type": "Person", name: "Paul Dobringer", jobTitle: "President, AI Society Vienna; Advisory Board, AI@Penn" },
+            { "@type": "Person", name: "Edward Dimapilis", jobTitle: "Vice President, AI Society Vienna" },
+            { "@type": "Person", name: "Sean Lee", jobTitle: "President, AI@Penn; Advisory Board, AI Society Vienna" },
+          ],
+        }}
+      />
       <Backdrop />
       <Navbar />
 

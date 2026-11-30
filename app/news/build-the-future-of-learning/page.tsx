@@ -6,6 +6,7 @@ import { Backdrop } from "@/components/Backdrop";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { site } from "@/lib/site";
+import { JsonLd } from "@/components/JsonLd";
 
 const title = "Build the Future of Learning - a vibe coding hackathon with Lovable";
 const description =
@@ -30,6 +31,39 @@ function Fact({ label, children }: { label: string; children: ReactNode }) {
 export default function HackathonPost() {
   return (
     <main className="relative min-h-screen overflow-hidden">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Event",
+          name: "Build the Future of Learning - AI Society Vienna x Lovable Hackathon",
+          description,
+          startDate: "2026-12-11",
+          endDate: "2026-12-11",
+          eventStatus: "https://schema.org/EventScheduled",
+          eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+          image: [`${site.url}/news/hackathon-poster.jpg`],
+          url: `${site.url}/news/build-the-future-of-learning`,
+          location: {
+            "@type": "Place",
+            name: "WU Vienna (Vienna University of Economics and Business)",
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Welthandelsplatz 1",
+              postalCode: "1020",
+              addressLocality: "Wien",
+              addressCountry: "AT",
+            },
+          },
+          organizer: { "@id": `${site.url}/#organization`, "@type": "Organization", name: site.name, url: site.url },
+          sponsor: [
+            { "@type": "Organization", name: "Lovable", url: "https://lovable.dev" },
+            { "@type": "Organization", name: "El Tony" },
+            { "@type": "Organization", name: "A Study Group" },
+          ],
+          maximumAttendeeCapacity: 50,
+          isAccessibleForFree: true,
+        }}
+      />
       <Backdrop />
       <Navbar />
 
