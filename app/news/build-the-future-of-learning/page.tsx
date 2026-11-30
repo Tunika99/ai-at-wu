@@ -14,8 +14,8 @@ const description =
 export const metadata: Metadata = {
   title: `${title} - AI Society Vienna`,
   description,
-  openGraph: { title, description, images: ["/news/hackathon-cover.png"], type: "article" },
-  twitter: { card: "summary_large_image", title, description, images: ["/news/hackathon-cover.png"] },
+  openGraph: { title, description, images: ["/news/hackathon-poster.jpg"], type: "article" },
+  twitter: { card: "summary_large_image", title, description, images: ["/news/hackathon-poster.jpg"] },
 };
 
 function Fact({ label, children }: { label: string; children: ReactNode }) {
@@ -47,8 +47,8 @@ export default function HackathonPost() {
         </p>
 
         <Image
-          src="/news/hackathon-cover.png"
-          alt="AI Society Vienna vibe coding hackathon: Build the future of learning"
+          src="/news/hackathon-poster.jpg"
+          alt="AI Society Vienna x Lovable hackathon at WU Vienna on 11 December 2026, in collaboration with A Study Group, powered by El Tony"
           width={1920}
           height={1080}
           priority
