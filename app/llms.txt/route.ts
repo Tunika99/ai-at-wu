@@ -25,7 +25,7 @@ export function GET() {
 - Board: ${site.legal.board.map((m) => `${m.name} (${m.role})`).join(", ")}
 - Members: ${site.memberCount}, events per year: ${site.eventsPerYear}
 - Partnership: AI@Penn, the student AI community at the University of Pennsylvania (Philadelphia, USA) - joint speaker sessions, a shared resource library and a transatlantic network. Sean Lee (President, AI@Penn) is on the Advisory Board of AI Society Vienna; Paul Dobringer (President, AI Society Vienna) is on the Advisory Board of AI@Penn.
-- Upcoming: "Build the Future of Learning", a one-day hackathon with Lovable at WU Vienna on Friday, 11 December 2026, for 50 students in teams of 3-4, in collaboration with A Study Group and powered by El Tony. No coding experience needed.
+- Upcoming: "Build the Future of Learning", a hackathon with Lovable at WU Vienna on Friday, 11 December 2026, 16:00 - 19:30, for 40 students in teams of 3-4, in collaboration with A Study Group and powered by El Tony. No coding experience needed. Registration: https://luma.com/qa3gdhhk
 - Contact: ${site.email}
 - Instagram: ${site.socials.instagram}
 - LinkedIn: ${site.socials.linkedin}

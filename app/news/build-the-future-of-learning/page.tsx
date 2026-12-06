@@ -10,7 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 
 const title = "Build the Future of Learning - a vibe coding hackathon with Lovable";
 const description =
-  "AI Society Vienna's one-day hackathon at WU Vienna on 11 December 2026: teams of 3-4 build tools that make learning better with Lovable. No coding experience needed.";
+  "AI Society Vienna's hackathon at WU Vienna on 11 December 2026, 16:00 - 19:30: teams of 3-4 build tools that make learning better with Lovable. No coding experience needed.";
 
 export const metadata: Metadata = {
   title: `${title} - AI Society Vienna`,
@@ -37,8 +37,9 @@ export default function HackathonPost() {
           "@type": "Event",
           name: "Build the Future of Learning - AI Society Vienna x Lovable Hackathon",
           description,
-          startDate: "2026-12-11",
-          endDate: "2026-12-11",
+          startDate: "2026-12-11T16:00:00+01:00",
+          endDate: "2026-12-11T19:30:00+01:00",
+          offers: { "@type": "Offer", url: "https://luma.com/qa3gdhhk", price: 0, priceCurrency: "EUR", availability: "https://schema.org/LimitedAvailability" },
           eventStatus: "https://schema.org/EventScheduled",
           eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
           image: [`${site.url}/news/hackathon-poster.jpg`],
@@ -60,7 +61,7 @@ export default function HackathonPost() {
             { "@type": "Organization", name: "El Tony" },
             { "@type": "Organization", name: "A Study Group" },
           ],
-          maximumAttendeeCapacity: 50,
+          maximumAttendeeCapacity: 40,
           isAccessibleForFree: true,
         }}
       />
@@ -76,8 +77,8 @@ export default function HackathonPost() {
           Build the future <span className="text-gradient">of learning.</span>
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-mist">
-          A one-day vibe coding hackathon at WU Vienna. Teams of 3-4 students build tools that make studying better -
-          with Lovable, from idea to working app in a single day. No coding experience needed.
+          An afternoon hackathon at WU Vienna. Teams of 3-4 students build tools that make studying better -
+          with Lovable, from idea to working app in one afternoon. No coding experience needed.
         </p>
 
         <Image
@@ -91,8 +92,8 @@ export default function HackathonPost() {
 
         <dl className="mt-10 grid gap-4 sm:grid-cols-2">
           <Fact label="WHERE">WU Vienna, Welthandelsplatz 1, 1020 Vienna</Fact>
-          <Fact label="WHEN">Friday, 11 December 2026</Fact>
-          <Fact label="WHO">50 students of all fields - teams of 3-4</Fact>
+          <Fact label="WHEN">Friday, 11 December 2026, 16:00 - 19:30</Fact>
+          <Fact label="WHO">40 students of all fields - teams of 3-4</Fact>
           <Fact label="TOOL">Lovable - build apps by chatting with AI</Fact>
         </dl>
 
@@ -112,7 +113,7 @@ export default function HackathonPost() {
           <h2 className="font-display mt-6 text-2xl font-semibold text-ink">How the day works</h2>
           <ol className="flex flex-col gap-2 pl-5 [list-style:decimal]">
             <li>Kick-off and a hands-on Lovable crash course</li>
-            <li>Six hours of building in your team</li>
+            <li>Building in your team</li>
             <li>Real students test every tool - their feedback counts</li>
             <li>3-minute pitches and the jury&apos;s decision</li>
           </ol>
@@ -126,14 +127,18 @@ export default function HackathonPost() {
           <div className="flex flex-col gap-5 rounded-[15px] bg-abyss/90 p-8 md:flex-row md:items-center md:justify-between">
             <div>
               <p className="font-mono text-[10px] tracking-[0.25em] text-mist">[ REGISTRATION ]</p>
-              <p className="mt-2 text-ink">Registration opens soon. Members hear about it first.</p>
+              <p className="mt-2 text-ink">
+                Registration is open: 40 places, every registration is reviewed. Register on your own or as a team.
+              </p>
             </div>
-            <Link
-              href="/join"
+            <a
+              href="https://luma.com/qa3gdhhk"
+              target="_blank"
+              rel="noopener noreferrer"
               className="glow-neon shrink-0 self-start rounded-full bg-neon px-6 py-3 text-sm font-semibold text-void md:self-auto"
             >
-              Become a member →
-            </Link>
+              Register now →
+            </a>
           </div>
         </div>
 
