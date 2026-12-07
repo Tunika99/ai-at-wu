@@ -93,7 +93,7 @@ export default function HackathonPost() {
         <dl className="mt-10 grid gap-4 sm:grid-cols-2">
           <Fact label="WHERE">WU Vienna, Welthandelsplatz 1, 1020 Vienna</Fact>
           <Fact label="WHEN">Friday, 11 December 2026, 16:00 - 19:30</Fact>
-          <Fact label="WHO">40 students of all fields - teams of 3-4</Fact>
+          <Fact label="WHO">Students of all fields - teams of 3-4, limited places</Fact>
           <Fact label="TOOL">Lovable - build apps by chatting with AI</Fact>
         </dl>
 
@@ -101,21 +101,14 @@ export default function HackathonPost() {
           <h2 className="font-display text-2xl font-semibold text-ink">The challenge</h2>
           <p>
             Everyone studies, and everyone knows what is broken about it. Build a tool that fixes one of those problems.
-            Pick a track:
           </p>
-          <ul className="flex flex-col gap-2 pl-5 [list-style:square]">
-            <li><b>Exam preparation</b> - turn a course into a smarter way to prepare</li>
-            <li><b>Group work</b> - projects that don&apos;t end in chaos</li>
-            <li><b>Studying alongside a job</b> - planning, focus and motivation</li>
-            <li><b>Accessibility</b> - learning for international students and different needs</li>
-          </ul>
 
-          <h2 className="font-display mt-6 text-2xl font-semibold text-ink">How the day works</h2>
+          <h2 className="font-display mt-6 text-2xl font-semibold text-ink">How the afternoon works</h2>
           <ol className="flex flex-col gap-2 pl-5 [list-style:decimal]">
             <li>Kick-off and a hands-on Lovable crash course</li>
             <li>Building in your team</li>
-            <li>Real students test every tool - their feedback counts</li>
-            <li>3-minute pitches and the jury&apos;s decision</li>
+            <li>3-minute pitches from every team</li>
+            <li>Peer voting: all participants vote for the winners</li>
           </ol>
           <p>
             You don&apos;t need to code. Business, economics and law students are explicitly welcome - the best teams
@@ -128,7 +121,7 @@ export default function HackathonPost() {
             <div>
               <p className="font-mono text-[10px] tracking-[0.25em] text-mist">[ REGISTRATION ]</p>
               <p className="mt-2 text-ink">
-                Registration is open: 40 places, every registration is reviewed. Register on your own or as a team.
+                Registration is open. Places are limited and we review every registration. Register on your own or as a team.
               </p>
             </div>
             <a
